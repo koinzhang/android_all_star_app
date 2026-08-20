@@ -39,6 +39,11 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".ui.activity.AuthorizeSuccessActivity"
+            android:exported="false"
+            android:label="@string/authorize_success_title"
+            android:theme="@style/Theme.AndroidAllStar.AuthorizeSuccess" />
 
     </application>
 

@@ -13,4 +13,14 @@
         <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
         <!-- Customize your theme here. -->
     </style>
+
+    <style name="Theme.AndroidAllStar.AuthorizeSuccess" parent="Theme.AndroidAllStar">
+        <item name="android:statusBarColor">@color/authorize_success_background</item>
+        <item name="android:navigationBarColor">@color/authorize_success_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="android:windowBackground">@color/authorize_success_background</item>
+        <item name="colorPrimary">@color/color_success</item>
+        <item name="colorPrimaryVariant">@color/color_success</item>
+    </style>
 </resources>

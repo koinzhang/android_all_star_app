@@ -17,6 +17,7 @@ import androidx.recyclerview.widget.RecyclerView
 import com.bupt.androidallstar.R
 import com.bupt.androidallstar.database.entity.AndroidLibraryEntity
 import com.bupt.androidallstar.databinding.FragmentHomeBinding
+import com.bupt.androidallstar.ui.activity.AuthorizeSuccessActivity
 import com.bupt.androidallstar.ui.adapter.AndroidLibraryAdapter
 import com.bupt.androidallstar.utils.CommonUtils.showToast
 import com.bupt.androidallstar.viewmodel.MainViewModel
@@ -81,6 +82,11 @@ class HomeFragment : Fragment() {
             binding.txtSearch to "search_start_txt",
             binding.txtCancel to "search_start_cancel_txt"
         )
+
+        binding.txtTitle.setOnLongClickListener {
+            startActivity(AuthorizeSuccessActivity.newIntent(requireContext()))
+            true
+        }
 
         binding.llSearchBar.setOnClickListener {
             it.findNavController()

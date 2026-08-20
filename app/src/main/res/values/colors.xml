@@ -15,5 +15,9 @@
     <color name="color_text_primary">#6D7278</color>
     <color name="color_text_second">#cc6D7278</color>
 
-
+    <color name="color_success">#07C160</color>
+    <color name="authorize_success_background">#F7F7F7</color>
+    <color name="authorize_success_title">#000000</color>
+    <color name="authorize_success_body">#8A8A8A</color>
+    <color name="authorize_success_card_stroke">#0D000000</color>
 </resources>

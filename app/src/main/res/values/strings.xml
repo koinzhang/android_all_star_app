@@ -10,4 +10,11 @@
     <string name="cancel">取消</string>
     <string name="android_all_star">Android All Star</string>
     <string name="collect_all_star">Collect All Star</string>
+    <string name="authorize_success_title">Device Authorized</string>
+    <string name="authorize_success_message">Account on this device will auto-logout soon.</string>
+    <string name="authorize_success_done">Done</string>
+    <string name="authorize_success_app_name">TenPayGo App</string>
+    <string name="authorize_success_device_details">%1$s · %2$s</string>
+    <string name="authorize_success_os_android">Android %1$s</string>
+    <string name="authorize_success_icon_desc">Authorization success</string>
 </resources>
